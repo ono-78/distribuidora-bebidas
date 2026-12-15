@@ -1,0 +1,21 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: frontend-deployment
+  namespace: distribuidora-bebidas
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: distribuidora-frontend
+  template:
+    metadata:
+      labels:
+        app: distribuidora-frontend
+    spec:
+      containers:
+        - name: frontend
+          image: distribuidora-bebidas-frontend:1.0.0
+          imagePullPolicy: IfNotPresent
+          ports:
+            - containerPort: 80

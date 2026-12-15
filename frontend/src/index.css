@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.bg-gray-gradient {
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #334155 100%);
+}
+
+.stroke-title {
+  text-shadow: 6px 8px 0 #ffffff;
+  -webkit-text-stroke: 8px #000000;
+  paint-order: stroke fill;
+}
+
+@media (max-width: 640px) {
+  .stroke-title {
+    text-shadow: 4px 5px 0 #ffffff;
+    -webkit-text-stroke: 5px #000000;
+  }
+}

@@ -1,0 +1,16 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: distribuidora-config
+  namespace: distribuidora-bebidas
+data:
+  NODE_ENV: "production"
+  PORT: "3000"
+  DB_HOST: "mysql-service"
+  DB_PORT: "3306"
+  DB_NAME: "distribuidora_bebidas"
+  DB_SYNCHRONIZE: "false"
+  JWT_EXPIRES_IN: "8h"
+  LOGIN_LOCKOUT_MINUTES: "2"
+  GITHUB_REPO_URL: "https://github.com/tu-usuario/distribuidora-bebidas"
+  DEPLOY_PUBLIC_URL: "https://distribuidora-bebidas.example.com"
